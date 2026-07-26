@@ -28,6 +28,7 @@ resource "azurerm_resource_group" "rg1" {
     rg1="centralindia"
     rg2 ="westeurope" 
     rg3="eastus"
+    rg4="eastus"
   }
   #  for_each =toset(var.resource_name1)
     name =each.key
